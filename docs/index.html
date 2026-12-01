@@ -3,13 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AudioShift for DreamOS</title>
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0e14">
+  <meta name="description" content="Audio Shift for Enigma2: commentary, synchronization, playlists, EPG and web management. English and Arabic guide.">
+  <meta property="og:title" content="Audio Shift — Features & guide">
+  <meta property="og:description" content="Keep the satellite picture, pick your commentary and line them up. English and Arabic guide.">
+  <meta property="og:image" content="https://xfayez95.github.io/audioshift/media/main-en.webp">
+  <link rel="icon" type="image/png" href="media/favicon.png">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="alternate" hreflang="ar" href="?lang=ar">
+  <title>Audio Shift — Features & guide</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="media.js"></script>
+  <script defer src="guides.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <h1>AudioShift for DreamOS</h1>
-  <p>Audio delay and source synchronization for DreamOS receivers.</p>
-  <h2>Install</h2>
-  <pre>wget -O - https://xfayez95.github.io/audioshift/installer.sh | sh</pre>
-  <p><a href="version.json">Update information</a> · <a href="changelog.txt">Changelog</a></p>
+  <a class="skip" href="#main">Skip to content / انتقل إلى المحتوى</a>
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Audio Shift">
+      <img class="brand-logo" src="media/logo.png" alt="" width="42" height="35">
+      <span class="brand-text"><strong>Audio Shift</strong><small>by xFayez95</small></span>
+    </a>
+    <nav id="navigation" aria-label="Main navigation"></nav>
+    <div class="languages" role="group" aria-label="Language / اللغة">
+      <button type="button" data-language="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-language="ar" lang="ar" aria-pressed="false">عربي</button>
+    </div>
+  </div></header>
+  <main id="main"></main>
+  <footer id="footer"></footer>
+  <noscript><p class="container">Audio Shift for Enigma2. Install: wget --no-check-certificate -O - https://xfayez95.github.io/audioshift/installer.sh | sh — Enable JavaScript to read the full bilingual guide. فعّل JavaScript لعرض الدليل باللغتين.</p></noscript>
 </body>
 </html>
