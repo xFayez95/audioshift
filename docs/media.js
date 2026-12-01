@@ -3,7 +3,7 @@
 // Video: { src: "media/start.mp4", poster: "media/start.webp",
 //   captions: [{ src: "media/start.en.vtt", lang: "en", label: "English" }] }
 // Empty src hides the item: a video section with no videos is not shown.
-// Receiver captures: gbquad4k, OpenATV 8.0.1, Audio Shift 1.6.4-r69.
+// Receiver captures: gbquad4k, OpenATV 8.0.1.
 // Tokens and account names are masked in every capture.
 window.audioShiftMedia = {
   overview: { src: { en: "media/main-en.webp", ar: "media/main-ar.webp" } },

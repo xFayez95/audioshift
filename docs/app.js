@@ -3,7 +3,7 @@
   const content = window.audioShiftContent;
   const media = window.audioShiftMedia;
   const guides = window.audioShiftGuides;
-  const VERSION = "1.6.4";
+  const VERSION = "2.0.0";
   const guideLabels = {
     en: { settings: "Every plugin setting, explained", settingsLead: "Follow the same order as the receiver’s Setup screen. Open a setting for its choices, default and when to use it. Labels match the English plugin so you can find them easily.", web: "A guide to the web manager", webLead: "Streams, Playlists and Channels: what each area and its controls do. Older installed builds may show fewer options.", search: "Find an option", expand: "Open all", collapse: "Close all", empty: "No matching options. Try another word.", results: "shown", receiverNav: "Settings", webNav: "Web manager", help: "Use UP/DOWN to select a row and LEFT/RIGHT to change selection values. OK opens the selected browser, keyboard or action; on ordinary settings it can save and close Setup. GREEN saves, RED or EXIT cancels pending ordinary edits. Actions already completed, such as playlist refreshes, successful provider reloads and EPG links, are saved separately and are not undone by cancelling Setup." },
     ar: { settings: "إعدادات البلوجن، خيار بخيار", settingsLead: "بنفس ترتيب شاشة الإعدادات على جهازك. افتح أي خيار لتعرف وظيفته والقيم المتاحة ومتى تحتاج تغيّره. أضفنا اسمه الإنجليزي لتقدر تطابقه بسهولة.", web: "دليل استخدام مدير الويب", webLead: "شرح أقسام المصادر والقوائم والقنوات، وما تفعله الأزرار داخل كل قسم. قد تختلف الخيارات في الإصدارات الأقدم.", search: "ابحث عن خيار", expand: "فتح الكل", collapse: "طيّ الكل", empty: "ما لقينا خياراً مطابقاً. جرّب كلمة ثانية.", results: "ظاهر", receiverNav: "الإعدادات", webNav: "مدير الويب", help: "تنقّل بالأعلى والأسفل، وغيّر قيم الخيارات باليمين واليسار. يفتح OK المتصفح أو لوحة المفاتيح أو الإجراء المحدد؛ وفي الإعدادات العادية قد يحفظ ويغلق الشاشة. الأخضر للحفظ، والأحمر أو EXIT لإلغاء التعديلات العادية التي لم تحفظها. الإجراءات المنفذة مثل تحديث القوائم وإعادة تحميل بيانات المزود بنجاح وربط الدليل تُحفظ بشكل مستقل، ولا يتراجع عنها إلغاء شاشة الإعدادات." }
@@ -42,7 +42,8 @@
   const section = (id, title, body, lead, u) => `<section id="${id}" class="section">${head(id, title, lead, u)}${body}</section>`;
 
   // One idea per line: split a paragraph into its sentences.
-  const sentences = text => text.split(/(?<=[.!?؟])\s+(?=\S)/).map(line => line.trim()).filter(Boolean);
+  // No regex lookbehind: older Safari (iOS before 16.4) cannot parse it and the whole page would stay blank.
+  const sentences = text => text.replace(/([.!?؟])\s+(?=\S)/g, "$1\u0000").split("\u0000").map(line => line.trim()).filter(Boolean);
   const choiceLine = line => {
     let html = escape(line).replace(/\s*\((default[^)]*|الافتراضي[^)]*)\)/, (_, word) => ` <span class="badge">${escape(word)}</span>`);
     const at = html.indexOf(": ");

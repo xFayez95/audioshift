@@ -51,7 +51,7 @@ window.audioShiftContent = {
     ],
     screenshot: "Screenshot to be added", video: "Video to be added", capture: "Planned capture", overviewCaption:"Main screen while a commentary stream plays: services on the left, streams with live EPG, and engine, buffer and delay status on top.",
     captures: {"overview": "Main screen while a commentary stream plays: services on the left, streams with live EPG, and engine, buffer and delay status on top.", "sync": "Sync screen: video and audio delay with Stop, Apply, Reset and Auto sync.", "autosync": "Auto sync on screen (Arabic interface): progress steps, then Synced.", "sources": "Audio sources in Grid layout (left) and List layout (right).", "providers": "Web manager › Playlists: known services, FoxFM and Online EPG auto-link (token hidden).", "epg": "EPG Mapping: choose a stream, then the guide channel to link it to.", "web": "Web manager › Streams: services, stream URLs, EPG links and reordering.", "appearance": "Grid layout in Charcoal beside List layout in Midnight blue.", "setup": "Setup screen with the web manager QR code (token hidden)."},
-    footer: "Audio Shift for Enigma2", footerNote:"English & Arabic feature guide · Version 1.6.4"
+    footer: "Audio Shift for Enigma2", footerNote:"English & Arabic feature guide · Version 2.0.0"
   },
   ar: {
     title:"Audio Shift — المميزات ودليل الاستخدام", nav:["المميزات","شروحات الفيديو","التثبيت","الأسئلة الشائعة"],
@@ -100,6 +100,6 @@ window.audioShiftContent = {
     ],
     screenshot:"ستُضاف لقطة الشاشة هنا",video:"سيُضاف الفيديو هنا",capture:"اللقطة المطلوبة",overviewCaption:"الشاشة الرئيسية أثناء تشغيل التعليق: الخدمات على اليمين، والمصادر مع دليل البرامج، وحالة المحرك والمخزن والتأخير في الأعلى.",
     captures:{"overview": "الشاشة الرئيسية أثناء تشغيل التعليق: الخدمات على اليمين، والمصادر مع دليل البرامج، وحالة المحرك والمخزن والتأخير في الأعلى.", "sync": "شاشة المزامنة: تأخير الصورة والصوت مع أزرار الإيقاف والتطبيق والتصفير والمزامنة التلقائية.", "autosync": "المزامنة التلقائية على الشاشة: خطوات التقدّم ثم «تمت المزامنة».", "sources": "مصادر الصوت بالعرض الشبكي (يمين) وبالقائمة (يسار).", "providers": "مدير الويب › قوائم التشغيل: الخوادم المعروفة وقائمة FoxFM والربط التلقائي بدليل البرامج (الرمز مخفي).", "epg": "ربط دليل البرامج: اختر المصدر ثم قناة الدليل التي تريد ربطه بها.", "web": "مدير الويب › المصادر: الخدمات وروابط البث وربط الدليل والترتيب.", "appearance": "العرض الشبكي بالألوان الفحمية بجانب العرض كقائمة بالأزرق الليلي.", "setup": "شاشة الإعدادات مع رمز QR لمدير الويب (الرمز مخفي)."},
-    footer:"Audio Shift لأجهزة Enigma2",footerNote:"دليل المميزات بالعربية والإنجليزية · الإصدار 1.6.4"
+    footer:"Audio Shift لأجهزة Enigma2",footerNote:"دليل المميزات بالعربية والإنجليزية · الإصدار 2.0.0"
   }
 };
