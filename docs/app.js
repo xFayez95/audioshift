@@ -55,7 +55,10 @@
     if (kind === "settings") {
       const shot = `media/setup-rows/${lang}-${n}.webp`;
       const extra = i === 18 ? `<a class="zoom layout-shot" data-group="row-${n}" href="media/layouts-${lang}.webp" data-caption="${escape(u.layoutsCaption)}"><img src="media/layouts-${lang}.webp" alt="${escape(u.layoutsCaption)}" loading="lazy" decoding="async"></a>` : "";
-      html += `<div class="row-shots"><a class="zoom row-shot" data-group="row-${n}" href="${shot}" data-caption="${escape(u.rowCaption)}"><img src="${shot}" alt="${escape(u.rowCaption)}" loading="lazy" decoding="async"></a>${extra}</div>`;
+      // On a phone the full-width row is too small to read; a stacked copy
+      // (name above, value below) is used instead.
+      const phone = `media/setup-rows/${lang}-${n}-m.webp`;
+      html += `<div class="row-shots"><a class="zoom row-shot" data-group="row-${n}" href="${shot}" data-caption="${escape(u.rowCaption)}"><picture><source media="(max-width: 640px)" srcset="${phone}"><img src="${shot}" alt="${escape(u.rowCaption)}" loading="lazy" decoding="async"></picture></a>${extra}</div>`;
     } else if (kind === "web") {
       const shot = `media/web-rows/${lang}-${n}.webp`;
       html += `<div class="row-shots"><a class="zoom web-shot" data-group="web-${n}" href="${shot}" data-caption="${escape(u.webCaption)}"><img src="${shot}" alt="${escape(u.webCaption)}" loading="lazy" decoding="async"></a></div>`;

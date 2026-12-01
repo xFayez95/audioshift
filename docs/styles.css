@@ -318,3 +318,5 @@ body.lb-lock { overflow: hidden; }
 .row-shots img, .layout-shot img { max-width: 100%; }
 .web-shot img { border-radius: 10px; border: 1px solid var(--line); box-shadow: 0 10px 24px -14px rgba(0,0,0,.9); max-width: 100%; }
 .row-shots .web-shot::after { bottom: 10px; translate: none; }
+.row-shot picture { display: block; }
+@media (max-width: 640px) { .row-shot img { max-width: min(100%, 420px); } }
