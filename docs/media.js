@@ -10,6 +10,7 @@ window.audioShiftMedia = {
   sync: { src: { en: "media/sync-en.webp", ar: "media/sync-ar.webp" } },
   autosync: { src: "media/autosync-stages.webp" },
   sources: { src: { en: "media/layouts-en.webp", ar: "media/layouts-ar.webp" } },
+  audiosource: { src: { en: "media/audio-source-en.webp", ar: "media/audio-source-ar.webp" } },
   providers: { src: { en: "media/web-playlists-en.webp", ar: "media/web-playlists-ar.webp" } },
   epg: { src: { en: "media/epg-en.webp", ar: "media/epg-ar.webp" } },
   web: { src: { en: "media/web-streams-en.webp", ar: "media/web-streams-ar.webp" } },
