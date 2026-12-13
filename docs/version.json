@@ -2,44 +2,46 @@
   "plugin": "AudioShift",
   "image": "dreamos",
   "package_type": "deb",
-  "latest_version": "1.6.2",
+  "latest_version": "2.0.1",
   "build": "r0",
-  "download_url": "https://github.com/xFayez95/audioshift/releases/download/v1.6.2-r0/audioshift-dreamos.deb",
+  "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.0.1-r0/audioshift-dreamos.deb",
   "installer_url": "https://xfayez95.github.io/audioshift/installer.sh",
   "changelog_url": "https://xfayez95.github.io/audioshift/changelog.txt",
   "changes": [
-    "Fixed: stopping a commentary stream now fully releases the receiver's audio output. Previously the audio device could stay busy after Stop, blocking other applications and, on some receivers and images, leaving the TV sound silent until Enigma2 was restarted.",
-    "Improved: stopping a commentary stream is now instant."
+    "Added the Control Deck layout and an Auto Sync workflow that measures, applies, and verifies the delay on supported channels.",
+    "On the Sync screen, keys 1 and 3 adjust the selected delay in 0.5-second steps.",
+    "On DreamOS Abertis channels, AudioShift skips Auto Sync capture to avoid the reported playback hang. Commentary and manual delay controls remain available."
   ],
   "cortexa15hf-neon-vfpv4": {
     "py3.13": {
-      "latest_version": "1.6.2",
+      "latest_version": "2.0.1",
       "build": "r0",
       "architecture": "cortexa15hf-neon-vfpv4",
       "package_name": "enigma2-plugin-extensions-audioshift",
-      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v1.6.2-r0/enigma2-plugin-extensions-audioshift-1.6.2-r0-cortexa15hf-neon-vfpv4-py3.13.ipk",
-      "sha256": "b2919a231468c7a741d52376ebcd6fc9254b6aed918a8f4b58d6f358d566e039",
+      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.0.1-r0/enigma2-plugin-extensions-audioshift-2.0.1-r0-cortexa15hf-neon-vfpv4-py3.13.ipk",
+      "sha256": "13a283e8d7faa811ea424609745e3fc3b252e976766f23cc4dfc4099754f14db",
       "changes": []
     },
     "py3.14": {
-      "latest_version": "1.6.2",
+      "latest_version": "2.0.1",
       "build": "r0",
       "architecture": "cortexa15hf-neon-vfpv4",
       "package_name": "enigma2-plugin-extensions-audioshift",
-      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v1.6.2-r0/enigma2-plugin-extensions-audioshift-1.6.2-r0-cortexa15hf-neon-vfpv4-py3.14.ipk",
-      "sha256": "7cf8fe4c922beb3d04be69ef0428c0ca7b44ee3983560bdf45ec1695b4dd36c9",
+      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.0.1-r0/enigma2-plugin-extensions-audioshift-2.0.1-r0-cortexa15hf-neon-vfpv4-py3.14.ipk",
+      "sha256": "5770b14d9c554191db677bb0474804d4cd6b296290e122c3e3c6bb6ff3b0cb0b",
       "changes": []
     }
   },
   "aarch64": {
     "py3.14": {
-      "latest_version": "1.6.2",
+      "latest_version": "2.0.1",
       "build": "r0",
       "architecture": "aarch64",
       "package_name": "enigma2-plugin-extensions-audioshift",
-      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v1.6.2-r0/enigma2-plugin-extensions-audioshift-1.6.2-r0-aarch64-py3.14.ipk",
-      "sha256": "d2b0290adeb4b2dbaf745bffd1accfaa9bbe669eb42d4c02b1d21c9f27a82076",
+      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.0.1-r0/enigma2-plugin-extensions-audioshift-2.0.1-r0-aarch64-py3.14.ipk",
+      "sha256": "8860dd0b0d0806527530fefc400d33d9165cd87ec226fe1025ad2e6fd3923c09",
       "changes": []
     }
-  }
+  },
+  "sha256": "9b74e66239b32babb8c430b9451679af21d739dd75c146d7364e5080dae9ec1b"
 }

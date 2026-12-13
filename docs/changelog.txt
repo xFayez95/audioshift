@@ -1,3 +1,9 @@
+AudioShift 2.0.1-r0
+
+- Added the Control Deck layout and an Auto Sync workflow that measures, applies, and verifies the delay on supported channels.
+- On the Sync screen, keys 1 and 3 adjust the selected delay in 0.5-second steps.
+- On DreamOS Abertis channels, AudioShift skips Auto Sync capture to avoid the reported playback hang. Commentary and manual delay controls remain available.
+
 AudioShift 1.6.2-r0
 
 - Fixed: stopping a commentary stream now fully releases the receiver's audio output. Previously the audio device could stay busy after Stop, blocking other applications and, on some receivers and images, leaving the TV sound silent until Enigma2 was restarted.
