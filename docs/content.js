@@ -31,9 +31,9 @@ window.audioShiftContent = {
       ["Stop commentary", "Press RED (Stop) to end the commentary and return to the channel’s normal sound."],
       ["Remote control keys", "Main screen: RED stops and returns to normal TV, GREEN resets only the audio delay, YELLOW starts Auto sync and BLUE opens the Sync controls. Keys 1/3 change the audio delay and 4/6 the video delay, and 0 applies the change; MENU opens Setup and INFO opens EPG Mapping."]
     ],
-    videosTitle: "Watch how it works", videosLead: "Video spaces are ready. Real recordings will be added in the next step.",
+    videosTitle: "Watch how it works", videosLead: "",
     videos: [
-      {id:"quick-start",title:"Start with your first channel",text:"Open Audio Shift, choose commentary and return to watching."},
+      {id:"quick-start",title:"Audio Shift in action",text:"Choose an Arabic commentary stream and watch Auto Sync line it up with the live match."},
       {id:"sync-demo",title:"Adjust audio and video timing",text:"Demonstrate both delay directions, fine adjustments and Auto sync where available."},
       {id:"web-demo",title:"Use the web manager",text:"Scan the QR code, import a playlist and organize streams from a phone or computer."}
     ],
@@ -85,8 +85,8 @@ window.audioShiftContent = {
       ["إيقاف التعليق","اضغط الأحمر (إيقاف) لإنهاء التعليق والعودة إلى صوت القناة المعتاد."],
       ["أزرار الريموت","في الشاشة الرئيسية: الأحمر يوقف التعليق ويرجعك للقناة، والأخضر يصفّر تأخير الصوت فقط، والأصفر يبدأ المزامنة التلقائية، والأزرق يفتح شاشة المزامنة. الأزرار 1/3 تغيّر تأخير الصوت و4/6 تأخير الصورة، والزر 0 يطبّق التغيير، وMENU يفتح الإعدادات، وINFO يفتح ربط دليل البرامج."]
     ],
-    videosTitle:"شاهد طريقة الاستخدام",videosLead:"أماكن الفيديوهات جاهزة. سنضيف تسجيلات فعلية في الخطوة التالية.",
-    videos:[{id:"quick-start",title:"ابدأ مع قناتك الأولى",text:"افتح Audio Shift واختر التعليق ثم تابع المشاهدة."},{id:"sync-demo",title:"اضبط توقيت الصوت والصورة",text:"شرح تأخير الصوت وتأخير الصورة والضبط الدقيق والمزامنة التلقائية عند توفرها."},{id:"web-demo",title:"استخدم مدير الويب",text:"امسح رمز QR واستورد قائمة ورتّب المصادر من الهاتف أو الكمبيوتر."}],
+    videosTitle:"شاهد طريقة الاستخدام",videosLead:"",
+    videos:[{id:"quick-start",title:"تجربة Audio Shift أثناء المباراة",text:"شاهد اختيار مصدر التعليق العربي ومزامنته تلقائيًا مع صورة المباراة."},{id:"sync-demo",title:"اضبط توقيت الصوت والصورة",text:"شرح تأخير الصوت وتأخير الصورة والضبط الدقيق والمزامنة التلقائية عند توفرها."},{id:"web-demo",title:"استخدم مدير الويب",text:"امسح رمز QR واستورد قائمة ورتّب المصادر من الهاتف أو الكمبيوتر."}],
     compatibility:"هل أنت جاهز لتجربتها؟",compatibilityLead:"اختر الحزمة المناسبة لجهازك وإصدار Python لديك.",
     columns:["النظام / المنصة","المعمارية","الحزمة"],platforms:[["DreamOS","ARM64",".deb"],["OE-Alliance · Python 3.13","Cortex-A15",".ipk"],["OE-Alliance · Python 3.14","Cortex-A15",".ipk"],["OE-Alliance · Python 3.14","AArch64",".ipk"]],
     compatibilityNote:"قد تختلف المميزات حسب إصدار الإضافة وجهازك وصورة النظام. حدّث إلى آخر إصدار لتحصل على المزامنة التلقائية وأحدث الخيارات.",

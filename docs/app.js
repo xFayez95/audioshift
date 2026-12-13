@@ -241,26 +241,30 @@
     document.querySelectorAll("[data-language]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.language === lang)));
     const nav = document.getElementById("navigation");
     nav.setAttribute("aria-label", lang === "ar" ? "التنقل الرئيسي" : "Main navigation");
-    const hasVideos = t.videos.some(item => srcOf(item.id));
-    const navItems = [["features", t.nav[0]], ["plugin-settings", guideLabels[lang].receiverNav], ["web-guide", guideLabels[lang].webNav], ["videos", t.nav[1]], ["installation", t.nav[2]], ["faq", t.nav[3]]].filter(([id]) => id !== "videos" || hasVideos);
+    const [featuredVideo, ...otherVideos] = t.videos.filter(item => srcOf(item.id));
+    const navItems = [["videos", t.nav[1]], ["features", t.nav[0]], ["plugin-settings", guideLabels[lang].receiverNav], ["web-guide", guideLabels[lang].webNav], ["installation", t.nav[2]], ["faq", t.nav[3]]].filter(([id]) => id !== "videos" || featuredVideo);
     nav.innerHTML = navItems.map(([id, label]) => `<a href="#${id}">${escape(label)}</a>`).join("");
 
     const heading = escape(t.heading).replace(escape(u.accent), `<em>${escape(u.accent)}</em>`);
-    const hero = `<section class="hero" id="top"><div class="reveal"><span class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>${escape(u.eyebrow)}</span><h1>${heading}</h1><p class="lead">${escape(t.intro)}</p><div class="pills"><span class="pill"><b>${escape(u.version)}</b>${VERSION}</span><span class="pill live">${escape(u.autosync)}</span><span class="pill">Enigma2</span><span class="pill">${escape(u.languages)}</span></div><div class="actions"><a class="button primary" href="#features">${escape(t.explore)}</a><a class="button" href="#installation">${escape(t.install)}</a></div></div><div class="screen reveal">${figure("overview", t)}</div></section>`;
+    const heroMedia = featuredVideo
+      ? `<div class="screen hero-video" id="videos">${figure(featuredVideo.id, t, "video")}<p>${escape(featuredVideo.title)}</p></div>`
+      : `<div class="screen reveal">${figure("overview", t)}</div>`;
+    const hero = `<section class="hero" id="top"><div class="reveal"><span class="eyebrow"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>${escape(u.eyebrow)}</span><h1>${heading}</h1><p class="lead">${escape(t.intro)}</p><div class="pills"><span class="pill"><b>${escape(u.version)}</b>${VERSION}</span><span class="pill live">${escape(u.autosync)}</span><span class="pill">Enigma2</span><span class="pill">${escape(u.languages)}</span></div><div class="actions"><a class="button primary" href="#features">${escape(t.explore)}</a><a class="button" href="#installation">${escape(t.install)}</a></div></div>${heroMedia}</section>`;
     const steps = `<ol class="steps">${t.steps.map(([title, text]) => `<li class="card reveal"><h3>${escape(title)}</h3><p>${escape(text)}</p></li>`).join("")}</ol>`;
+    const overview = featuredVideo ? `<div class="overview-shot reveal">${figure("overview", t)}</div>` : "";
     const features = `<div class="features">${t.features.map((item, i) => `<article id="${item.id}" class="feature card reveal"><div><span class="num">${String(i + 1).padStart(2, "0")}</span><h3>${escape(item.title)}</h3><p>${escape(item.text)}</p><details class="feature-details"><summary>${escape(t.more)}<span class="sr-only">: ${escape(item.title)}</span></summary><ul>${item.bullets.map(text => `<li>${escape(text)}</li>`).join("")}</ul>${item.note ? `<p class="note">${escape(item.note)}</p>` : ""}</details></div>${figure(item.id, t)}</article>`).join("")}</div>`;
     const everyday = `<div class="details-grid">${t.extras.map(([title, text]) => `<article class="card reveal"><h3>${escape(title)}</h3><p>${escape(text)}</p></article>`).join("")}</div>`;
-    const videos = `<div class="details-grid">${t.videos.filter(item => srcOf(item.id)).map(item => `<article class="card reveal">${figure(item.id, t, "video")}<h3>${escape(item.title)}</h3><p>${escape(item.text)}</p></article>`).join("")}</div>`;
+    const videos = `<div class="details-grid video-guides">${otherVideos.map(item => `<article class="card reveal">${figure(item.id, t, "video")}<h3>${escape(item.title)}</h3><p>${escape(item.text)}</p></article>`).join("")}</div>`;
     const installation = `<div class="install-grid"><div class="install card reveal"><h3>${escape(t.installHeading)}</h3><p>${escape(t.installText)}</p><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><button type="button" id="copy-command">${escape(t.copy)}</button></div><pre tabindex="0"><code id="install-command">${escape(command)}</code></pre></div><p id="copy-status" role="status" aria-live="polite"></p><p>${escape(t.restart)}</p></div><div class="card reveal"><div class="table-wrap"><table><thead><tr>${t.columns.map(text => `<th scope="col">${escape(text)}</th>`).join("")}</tr></thead><tbody>${t.platforms.map(row => `<tr>${row.map(text => `<td><bdi>${escape(text)}</bdi></td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="note" style="padding:0 18px 18px">${escape(t.compatibilityNote)}</p></div></div>`;
     const faq = `<div class="faq">${t.faq.map(([q, a]) => `<details class="card reveal"><summary>${escape(q)}</summary><p>${escape(a)}</p></details>`).join("")}</div>`;
 
     document.getElementById("main").innerHTML = `<div class="container">${hero}`
-      + section("getting-started", t.start, steps, t.startLead, u)
+      + section("getting-started", t.start, steps + overview, t.startLead, u)
       + section("features", t.featuresTitle, features, t.featuresLead, u)
       + section("viewing", t.everyday, everyday, "", u)
       + section("plugin-settings", guideLabels[lang].settings, guideBody("settings", lang), guideLabels[lang].settingsLead, u)
       + section("web-guide", guideLabels[lang].web, guideBody("web", lang), guideLabels[lang].webLead, u)
-      + (hasVideos ? section("videos", t.videosTitle, videos, t.videosLead, u) : "")
+      + (otherVideos.length ? section("more-videos", t.videosTitle, videos, t.videosLead, u) : "")
       + section("installation", t.compatibility, installation, t.compatibilityLead, u)
       + section("faq", t.faqTitle, faq, "", u) + "</div>";
     document.getElementById("footer").innerHTML = `<div class="container"><img src="media/logo.png" alt=""><span class="grow">${escape(t.footer)} · ${escape(t.footerNote)}</span></div>`;

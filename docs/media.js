@@ -16,5 +16,6 @@ window.audioShiftMedia = {
   web: { src: { en: "media/web-streams-en.webp", ar: "media/web-streams-ar.webp" } },
   appearance: { src: "media/appearance-en.webp" },
   setup: { src: { en: "media/setup-en.webp", ar: "media/setup-ar.webp" } },
-  "quick-start": { src: "" }, "sync-demo": { src: "" }, "web-demo": { src: "" }
+  "quick-start": { src: "media/AudioShift-xFayez95-1080p.mp4", poster: "media/audioshift-video-poster.webp" },
+  "sync-demo": { src: "" }, "web-demo": { src: "" }
 };
