@@ -1,3 +1,15 @@
+AudioShift 2.1.0-r0
+
+English
+
+- Fox FM now requires a token. Reloading Fox FM updates old links automatically.
+- Improved text rendering across the receiver screens.
+
+العربية
+
+- أصبح Fox FM يتطلب رمز دخول. عند إعادة تحميل القائمة، تُحدَّث الروابط القديمة تلقائيًا.
+- تحسين عرض النصوص في شاشات الإضافة على جهاز الاستقبال.
+
 AudioShift 2.0.1-r0
 
 - Added the Control Deck layout and an Auto Sync workflow that measures, applies, and verifies the delay on supported channels.
