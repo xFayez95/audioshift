@@ -9,7 +9,9 @@
   "changelog_url": "https://xfayez95.github.io/audioshift/changelog.txt",
   "changes": [
     "Fox FM now requires a token. Reloading Fox FM updates old links automatically.",
-    "Improved text rendering across the receiver screens."
+    "Improved text rendering across the receiver screens.",
+    "أصبح Fox FM يتطلب رمز دخول. عند إعادة تحميل القائمة، تُحدَّث الروابط القديمة تلقائيًا.",
+    "تحسين عرض النصوص في شاشات الإضافة على جهاز الاستقبال."
   ],
   "cortexa15hf-neon-vfpv4": {
     "py3.13": {
@@ -19,10 +21,7 @@
       "package_name": "enigma2-plugin-extensions-audioshift",
       "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.0-r0/enigma2-plugin-extensions-audioshift-2.1.0-r0-cortexa15hf-neon-vfpv4-py3.13.ipk",
       "sha256": "2cd21adaf85652ad60b68b53dc674015fb30b73c7430c1e71d2c0b63b7c40964",
-      "changes": [
-        "Fox FM now requires a token. Reloading Fox FM updates old links automatically.",
-        "Improved text rendering across the receiver screens."
-      ]
+      "changes": []
     },
     "py3.14": {
       "latest_version": "2.1.0",
@@ -31,10 +30,7 @@
       "package_name": "enigma2-plugin-extensions-audioshift",
       "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.0-r0/enigma2-plugin-extensions-audioshift-2.1.0-r0-cortexa15hf-neon-vfpv4-py3.14.ipk",
       "sha256": "d4e3366c6da0f620d3e707eb3da05f4620bff1e6280755c9be5e1d4409022c65",
-      "changes": [
-        "Fox FM now requires a token. Reloading Fox FM updates old links automatically.",
-        "Improved text rendering across the receiver screens."
-      ]
+      "changes": []
     }
   },
   "aarch64": {
@@ -45,10 +41,7 @@
       "package_name": "enigma2-plugin-extensions-audioshift",
       "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.0-r0/enigma2-plugin-extensions-audioshift-2.1.0-r0-aarch64-py3.14.ipk",
       "sha256": "a3e88df63201aecb4e89050857dd53d39c3a80a8906b3558004a6169fb58e7a7",
-      "changes": [
-        "Fox FM now requires a token. Reloading Fox FM updates old links automatically.",
-        "Improved text rendering across the receiver screens."
-      ]
+      "changes": []
     }
   },
   "sha256": "33b509bf08b532f86fca471300adf8c3da7c0f70c544c55be63749d2ca868325"
