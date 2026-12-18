@@ -1,3 +1,15 @@
+AudioShift 2.1.1-r0
+
+English
+
+- Improved Orange, Best and SatFamily playlist reloading.
+- Fixed playlist validation errors that could prevent successful stream generation
+
+العربية
+
+- تحسين إعادة تحميل قوائم Orange وBest وSatFamily.
+- إصلاح أخطاء التحقق من القوائم التي قد تمنع توليد الروابط بنجاح.
+
 AudioShift 2.1.0-r0
 
 English
