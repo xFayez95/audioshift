@@ -1,3 +1,17 @@
+AudioShift 2.2.0-r0
+
+English
+
+- Improved Auto Sync compatibility with receivers such as Dreambox DM900 and Octagon SF8008 4K Twin.
+- Improved Auto Sync when using native timeshift.
+- Removed unnecessary stream validation during Fox FM and AnisFM playlist reloading.
+
+العربية
+
+- تحسين توافق المزامنة التلقائية مع أجهزة مثل Dreambox DM900 وOctagon SF8008 4K Twin.
+- تحسين المزامنة التلقائية عند استخدام التايم شفت الأصلي للنظام.
+- إزالة التحقق غير الضروري من تشغيل البث عند إعادة تحميل قوائم Fox FM وAnisFM.
+
 AudioShift 2.1.1-r0
 
 English
