@@ -2,59 +2,55 @@
   "plugin": "AudioShift",
   "image": "dreamos",
   "package_type": "deb",
-  "latest_version": "2.2.0",
+  "latest_version": "2.1.1",
   "build": "r0",
-  "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.2.0-r0/audioshift-dreamos.deb",
+  "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.1-r0/audioshift-dreamos.deb",
   "installer_url": "https://xfayez95.github.io/audioshift/installer.sh",
   "changelog_url": "https://xfayez95.github.io/audioshift/changelog.txt",
   "changes": [
-    "Improved Auto Sync compatibility with receivers such as Dreambox DM900 and Octagon SF8008 4K Twin.",
-    "Improved Auto Sync when using native timeshift.",
-    "Removed unnecessary stream validation during Fox FM and AnisFM playlist reloading.",
-    "تحسين توافق المزامنة التلقائية مع أجهزة مثل Dreambox DM900 وOctagon SF8008 4K Twin.",
-    "تحسين المزامنة التلقائية عند استخدام التايم شفت الأصلي للنظام.",
-    "إزالة التحقق غير الضروري من تشغيل البث عند إعادة تحميل قوائم Fox FM وAnisFM."
+    "Improved Orange, Best and SatFamily playlist reloading.",
+    "Fixed playlist validation errors that could prevent successful stream generation",
+    "تحسين إعادة تحميل قوائم Orange وBest وSatFamily.",
+    "إصلاح أخطاء التحقق من القوائم التي قد تمنع توليد الروابط بنجاح."
   ],
   "cortexa15hf-neon-vfpv4": {
     "py3.13": {
-      "latest_version": "2.2.0",
+      "latest_version": "2.1.1",
       "build": "r0",
       "architecture": "cortexa15hf-neon-vfpv4",
       "package_name": "enigma2-plugin-extensions-audioshift",
-      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.2.0-r0/enigma2-plugin-extensions-audioshift-2.2.0-r0-cortexa15hf-neon-vfpv4-py3.13.ipk",
-      "sha256": "6294fcf1bfd20160c66071db7aecb7df63a7f79fc5d38b473b4d21f170a82677",
+      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.1-r0/enigma2-plugin-extensions-audioshift-2.1.1-r0-cortexa15hf-neon-vfpv4-py3.13.ipk",
+      "sha256": "e92775636b40ed2bdbbaad830fbbf001d7aa74f16ed887f9a60f04611be886e2",
       "changes": []
     },
     "py3.14": {
-      "latest_version": "2.2.0",
+      "latest_version": "2.1.1",
       "build": "r0",
       "architecture": "cortexa15hf-neon-vfpv4",
       "package_name": "enigma2-plugin-extensions-audioshift",
-      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.2.0-r0/enigma2-plugin-extensions-audioshift-2.2.0-r0-cortexa15hf-neon-vfpv4-py3.14.ipk",
-      "sha256": "08ee9c8e2be0cc8471b55041dd8fafa7851caa5d13d46269016dd5d70a6d6640",
+      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.1-r0/enigma2-plugin-extensions-audioshift-2.1.1-r0-cortexa15hf-neon-vfpv4-py3.14.ipk",
+      "sha256": "66acf8f7ae74f0bd0937da62357f5260e04d0cd59e9aa95434affcf73155a8b1",
       "changes": []
     }
   },
   "aarch64": {
     "py3.14": {
-      "latest_version": "2.2.0",
+      "latest_version": "2.1.1",
       "build": "r0",
       "architecture": "aarch64",
       "package_name": "enigma2-plugin-extensions-audioshift",
-      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.2.0-r0/enigma2-plugin-extensions-audioshift-2.2.0-r0-aarch64-py3.14.ipk",
-      "sha256": "4f340d07b3f0f821750e8d774fa226a50de17e8562a1d21fc7791852e12ccf10",
+      "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.1.1-r0/enigma2-plugin-extensions-audioshift-2.1.1-r0-aarch64-py3.14.ipk",
+      "sha256": "96a7b8094e41cff2fd7f4c17c98267466aaee4c6e952d0ce8f9721c2d9c49bfb",
       "changes": []
     }
   },
-  "sha256": "7f4f0b824a81ab3feb94030412f917da426c6e3a7e27e3b855c1872c693a9448",
+  "sha256": "5469c8febe5ee3a2c7afd384799f31eaa2fa3172251ca10c85acbbf57e003c8b",
   "changes_en": [
-    "Improved Auto Sync compatibility with receivers such as Dreambox DM900 and Octagon SF8008 4K Twin.",
-    "Improved Auto Sync when using native timeshift.",
-    "Removed unnecessary stream validation during Fox FM and AnisFM playlist reloading."
+    "Improved Orange, Best and SatFamily playlist reloading.",
+    "Fixed playlist validation errors that could prevent successful stream generation"
   ],
   "changes_ar": [
-    "تحسين توافق المزامنة التلقائية مع أجهزة مثل Dreambox DM900 وOctagon SF8008 4K Twin.",
-    "تحسين المزامنة التلقائية عند استخدام التايم شفت الأصلي للنظام.",
-    "إزالة التحقق غير الضروري من تشغيل البث عند إعادة تحميل قوائم Fox FM وAnisFM."
+    "تحسين إعادة تحميل قوائم Orange وBest وSatFamily.",
+    "إصلاح أخطاء التحقق من القوائم التي قد تمنع توليد الروابط بنجاح."
   ]
 }
