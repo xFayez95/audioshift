@@ -1,3 +1,19 @@
+AudioShift 2.2.0-r4
+
+English
+
+- Fixed left/right audio channel selection on DreamOS.
+- Fixed the black screen after stopping picture delay on ICAM channels.
+- Fixed picture delay issues on Abertis channels.
+- Improved picture delay accuracy for ICAM and Abertis channels.
+
+العربية
+
+- إصلاح مشكلة اختيار القناة الصوتية اليمنى واليسرى على DreamOS.
+- إصلاح مشكلة الشاشة السوداء بعد إيقاف تأخير الصورة على قنوات ICAM.
+- إصلاح مشاكل تأخير الصورة على قنوات Abertis.
+- تحسين دقة تأخير الصورة على قنوات ICAM وAbertis.
+
 AudioShift 2.2.0-r1
 
 English

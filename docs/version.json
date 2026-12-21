@@ -3,17 +3,19 @@
   "image": "dreamos",
   "package_type": "deb",
   "latest_version": "2.2.0",
-  "build": "r0",
-  "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.2.0-r1/audioshift-dreamos.deb",
+  "build": "r4",
+  "download_url": "https://github.com/xFayez95/audioshift/releases/download/v2.2.0-r4/audioshift-dreamos.deb",
   "installer_url": "https://xfayez95.github.io/audioshift/installer.sh",
   "changelog_url": "https://xfayez95.github.io/audioshift/changelog.txt",
   "changes": [
-    "Improved Auto Sync compatibility with receivers such as Dreambox DM900 and Octagon SF8008 4K Twin.",
-    "Improved Auto Sync when using native timeshift.",
-    "Removed unnecessary stream validation during Fox FM and AnisFM playlist reloading.",
-    "تحسين توافق المزامنة التلقائية مع أجهزة مثل Dreambox DM900 وOctagon SF8008 4K Twin.",
-    "تحسين المزامنة التلقائية عند استخدام التايم شفت الأصلي للنظام.",
-    "إزالة التحقق غير الضروري من تشغيل البث عند إعادة تحميل قوائم Fox FM وAnisFM."
+    "Fixed left/right audio channel selection on DreamOS.",
+    "Fixed the black screen after stopping picture delay on ICAM channels.",
+    "Fixed picture delay issues on Abertis channels.",
+    "Improved picture delay accuracy for ICAM and Abertis channels.",
+    "إصلاح مشكلة اختيار القناة الصوتية اليمنى واليسرى على DreamOS.",
+    "إصلاح مشكلة الشاشة السوداء بعد إيقاف تأخير الصورة على قنوات ICAM.",
+    "إصلاح مشاكل تأخير الصورة على قنوات Abertis.",
+    "تحسين دقة تأخير الصورة على قنوات ICAM وAbertis."
   ],
   "cortexa15hf-neon-vfpv4": {
     "py3.13": {
@@ -46,15 +48,17 @@
       "changes": []
     }
   },
-  "sha256": "7f4f0b824a81ab3feb94030412f917da426c6e3a7e27e3b855c1872c693a9448",
+  "sha256": "0a358729728a7803a2c50dd4f8e1c017615b156cc027b4aadf269e4b1582e660",
   "changes_en": [
-    "Improved Auto Sync compatibility with receivers such as Dreambox DM900 and Octagon SF8008 4K Twin.",
-    "Improved Auto Sync when using native timeshift.",
-    "Removed unnecessary stream validation during Fox FM and AnisFM playlist reloading."
+    "Fixed left/right audio channel selection on DreamOS.",
+    "Fixed the black screen after stopping picture delay on ICAM channels.",
+    "Fixed picture delay issues on Abertis channels.",
+    "Improved picture delay accuracy for ICAM and Abertis channels."
   ],
   "changes_ar": [
-    "تحسين توافق المزامنة التلقائية مع أجهزة مثل Dreambox DM900 وOctagon SF8008 4K Twin.",
-    "تحسين المزامنة التلقائية عند استخدام التايم شفت الأصلي للنظام.",
-    "إزالة التحقق غير الضروري من تشغيل البث عند إعادة تحميل قوائم Fox FM وAnisFM."
+    "إصلاح مشكلة اختيار القناة الصوتية اليمنى واليسرى على DreamOS.",
+    "إصلاح مشكلة الشاشة السوداء بعد إيقاف تأخير الصورة على قنوات ICAM.",
+    "إصلاح مشاكل تأخير الصورة على قنوات Abertis.",
+    "تحسين دقة تأخير الصورة على قنوات ICAM وAbertis."
   ]
 }
